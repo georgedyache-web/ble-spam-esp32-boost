@@ -16,14 +16,11 @@ jobs:
         with:
           python-version: '3.11'
 
-
-            - name: Install uFBT and build
+      - name: Install uFBT and build
         run: |
           pip install ufbt
-          ufbt update --channel=release --version=1.5.1
+          ufbt update --index-url=https://flipperzero.one --channel=release --version=1.5.1
           ufbt
-          
-        
 
       - name: Upload FAP artifact
         uses: actions/upload-artifact@v4
