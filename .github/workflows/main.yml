@@ -19,7 +19,7 @@ jobs:
       - name: Install uFBT and build
         run: |
           pip install ufbt
-          ufbt update --index-url=https://flipperzero.one --channel=release --version=1.5.1
+          ufbt update --tag=1.5.1
           ufbt
 
       - name: Upload FAP artifact
